@@ -6,7 +6,7 @@ export default function Ex7ShadcnButton() {
     <p>Exercițiul 7: de rezolvat</p>
     <div><Button variant="brand" className="text-white">test</Button>
       <Button variant="outline">Detalii</Button>                           {/* //varianta="outline" e folosit ca param-argument pentru <Button></Button> */}
-      <Button variant="disabled" className="text-white bg-gray-80">Stoc epuizat</Button>
+      <Button variant="disabled" className="">Stoc epuizat</Button>
       <span> In cos:</span></div>
 
     <div>

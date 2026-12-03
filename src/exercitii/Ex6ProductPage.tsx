@@ -2,7 +2,7 @@ import { products } from "../date";
 import type { Product } from "../date";
 
 type ProductCardProps = {
-  product: Product;
+  product: Product;     // aici avem numele wrapperului pentru props, cel pe care-l trimitem in ProductCard -> product={product}
 };
 
 function ProductCard({ product }: ProductCardProps) {
@@ -32,9 +32,10 @@ export default function Ex6ProductPage() {
         <span className=" ml-auto">Coș (0)</span>
       </header>
       <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
-        {products.map((product) => (
-          <ProductCard key={product.id} product={product} />
-        ))}
+        {products.map((x) => (
+          <ProductCard key={x.id} product={x} />    //trimitem cu ProductCard props wrapped in product 
+                                                  // - daca wrapperul e denumit diferit de cel din props interface, nu va functiona
+        ))}                                         
       </div>
     </div>
   );

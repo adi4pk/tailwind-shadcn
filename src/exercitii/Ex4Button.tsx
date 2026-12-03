@@ -16,7 +16,7 @@ export default function Ex4Button() {
   return (
     <div className="flex gap-3 items-center border-[#646361] rounded-md border-1 p-0.5 ">
       <Button aaaonClick={() => setCount(count+1)} varianta="primary" >Adauga in cos</Button>   //wrap setCount into aaaonClick
-      <Button varianta="outline">Detalii</Button>                           {/* //varianta="outline" e folosit ca param-argument pentru <Button></Button> */}
+      <Button varianta="outline" >Detalii</Button>                           {/* //varianta="outline" e folosit ca param-argument pentru <Button></Button> */}
       <Button disableddd={false} varianta="primary">Stoc epuizat</Button>
       <span> In cos: {count}</span>
 
@@ -35,8 +35,8 @@ export default function Ex4Button() {
     ? "bg-gray-900 text-white hover:bg-red-500"
     : "border border-gray-300 text-gray-900 hover:bg-gray-100";
 
-
-
+/// <button>-ul nu stie ce valoarea are const colors, il primeste si afiseaza stilul in functie de valoarea lui varianta.
+/// <button>-ul returnat nu stie ce face aaaonClick, stie doar ca functia asta va fi executata prin onClick
   return (
     <button disabled={disableddd} onClick={aaaonClick} className={`${base} ${colors}`}>     //uses aaaonClick without knowning it's gonna setCount
       {children}

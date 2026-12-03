@@ -9,15 +9,7 @@ export type Product = {
 };
 
 export const products: Product[] = [
-  {
-    id: 1,
-    name: "Căști wireless Nova",
-    category: "Audio",
-    price: 349,
-    stock: 12,
-    description: "Căști over-ear cu anularea zgomotului și autonomie de 30 de ore.",
-    image: "/produse/casti.svg",
-  },
+  
   {
     id: 2,
     name: "Tastatură mecanică K87",
@@ -26,6 +18,15 @@ export const products: Product[] = [
     stock: 3,
     description: "Tastatură compactă, switch-uri tactile, iluminare RGB.",
     image: "/produse/tastatura.svg",
+  },
+  {
+    id: 1,
+    name: "Căști wireless Nova",
+    category: "Audio",
+    price: 349,
+    stock: 12,
+    description: "Căști over-ear cu anularea zgomotului și autonomie de 30 de ore.",
+    image: "/produse/casti.svg",
   },
   {
     id: 3,
